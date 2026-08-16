@@ -26,6 +26,7 @@ INDEX_DIRECTORY = Path("data/index")
 ROUTES_PATH = Path("data/escalation_routes.json")
 DATABASE_PATH = Path("data/docubot.db")
 DEMO_CORPUS_DIRECTORY = Path("demo_corpus")
+DEMO_SUPPORT_DATA_PATH = Path("demo_support_operations.csv")
 
 st.set_page_config(page_title="DocuBot", page_icon="📚", layout="wide")
 st.markdown(
@@ -410,6 +411,11 @@ with support_analytics_tab:
         "Upload exported support cases to find recurring issues and connect them to documentation gaps. "
         "Files are analyzed locally and are not sent to OpenAI."
     )
+    if st.button("Load demo support data", key="load_demo_support_data"):
+        st.session_state.demo_support_cases = read_support_cases(
+            DEMO_SUPPORT_DATA_PATH.name,
+            DEMO_SUPPORT_DATA_PATH.read_bytes(),
+        )
     support_upload = st.file_uploader(
         "Upload support cases (CSV or Excel)",
         type=["csv", "xlsx"],
@@ -421,9 +427,15 @@ with support_analytics_tab:
             "Optional: handling_minutes/resolution_time, satisfaction/csat, escalated/transferred. "
             "Handling time can also be calculated from created_at and resolved_at."
         )
+    cases = st.session_state.get("demo_support_cases")
     if support_upload:
         try:
             cases = read_support_cases(support_upload.name, support_upload.getvalue())
+        except (ValueError, ImportError) as error:
+            st.error(str(error))
+            cases = None
+    if cases is not None:
+        try:
             support_result = analyze_support_cases(cases, interaction_store.gap_groups(limit=500))
         except (ValueError, ImportError) as error:
             st.error(str(error))
