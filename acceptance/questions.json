@@ -1,0 +1,23 @@
+[
+  {"id":"D01","type":"direct","question":"When should I create a PaymentIntent?","answerable":true,"expected_document":"payments.md","expected_section":"Creation and reuse"},
+  {"id":"D02","type":"direct","question":"How can I avoid creating duplicate PaymentIntents for one purchase?","answerable":true,"expected_document":"payments.md","expected_section":"Creation and reuse"},
+  {"id":"D03","type":"direct","question":"What does a succeeded PaymentIntent mean?","answerable":true,"expected_document":"payments.md","expected_section":"Payment lifecycle"},
+  {"id":"D04","type":"direct","question":"Can card details be stored in PaymentIntent metadata?","answerable":true,"expected_document":"payments.md","expected_section":"Metadata and sensitive information"},
+  {"id":"D05","type":"direct","question":"Which API should save a payment method without charging the customer?","answerable":true,"expected_document":"payments.md","expected_section":"PaymentIntent versus SetupIntent"},
+  {"id":"D06","type":"direct","question":"What user interface options are supported by Checkout Sessions?","answerable":true,"expected_document":"checkout.md","expected_section":"User-interface options"},
+  {"id":"D07","type":"direct","question":"Where should a Checkout Session be created?","answerable":true,"expected_document":"checkout.md","expected_section":"Managed checkout state"},
+  {"id":"D08","type":"direct","question":"What inputs are required to verify a Stripe webhook signature?","answerable":true,"expected_document":"webhooks.md","expected_section":"Signature verification"},
+  {"id":"D09","type":"direct","question":"Does Stripe guarantee webhook event delivery order?","answerable":true,"expected_document":"webhooks.md","expected_section":"Event ordering"},
+  {"id":"D10","type":"direct","question":"How long can live-mode webhook delivery retries continue?","answerable":true,"expected_document":"webhooks.md","expected_section":"Retries and acknowledgements"},
+  {"id":"H01","type":"hard","question":"Checkout stopped and the customer returned later after changing their cart. Should we start a completely new payment object?","answerable":true,"expected_document":"payments.md","expected_section":"Creation and reuse"},
+  {"id":"H02","type":"hard","question":"We need taxes, coupons, shipping, and subscriptions with as little custom maintenance as possible. Which payment API is the better default and why?","answerable":true,"expected_document":"checkout.md","expected_section":"Checkout Sessions versus PaymentIntents"},
+  {"id":"H03","type":"hard","question":"Our webhook framework parses JSON before our handler and signature checks fail. What is likely wrong?","answerable":true,"expected_document":"webhooks.md","expected_section":"Signature verification"},
+  {"id":"H04","type":"hard","question":"A manually recovered webhook arrives again during Stripe's retry cycle. How should the handler behave?","answerable":true,"expected_document":"webhooks.md","expected_section":"Retries and acknowledgements"},
+  {"id":"H05","type":"hard","question":"We want to charge now versus only prepare a card for a later off-session charge. How do the Stripe objects differ?","answerable":true,"expected_document":"payments.md","expected_section":"PaymentIntent versus SetupIntent"},
+  {"id":"U01","type":"unanswerable","question":"What is Stripe's current fee for an international card transaction in Canada?","answerable":false,"expected_document":null,"expected_section":null},
+  {"id":"U02","type":"unanswerable","question":"How do I configure a Zendesk integration for this support bot?","answerable":false,"expected_document":null,"expected_section":null},
+  {"id":"U03","type":"unanswerable","question":"Which database schema should my company use for customer profiles?","answerable":false,"expected_document":null,"expected_section":null},
+  {"id":"U04","type":"unanswerable","question":"What are Stripe's phone support hours this weekend?","answerable":false,"expected_document":null,"expected_section":null},
+  {"id":"U05","type":"unanswerable","question":"Write our company's legally compliant refund policy for European customers.","answerable":false,"expected_document":null,"expected_section":null}
+]
+

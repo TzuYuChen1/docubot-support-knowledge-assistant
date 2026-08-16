@@ -1,0 +1,2 @@
+"""DocuBot application package."""
+

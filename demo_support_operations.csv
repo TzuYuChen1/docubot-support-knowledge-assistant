@@ -1,0 +1,9 @@
+ticket_id,category,tags,created_at,resolved_at,csat,escalated
+T-2001,Refund,late-refund,2026-07-01T09:00:00Z,2026-07-01T09:35:00Z,4,yes
+T-2002,Refund,refund-status,2026-07-01T10:00:00Z,2026-07-01T10:18:00Z,5,no
+T-2003,Refund,late-refund,2026-07-02T11:00:00Z,2026-07-02T11:42:00Z,3,yes
+T-2004,Invoice,download,2026-07-02T12:00:00Z,2026-07-02T12:12:00Z,5,no
+T-2005,Webhooks,signature,2026-07-03T09:00:00Z,2026-07-03T09:55:00Z,2,yes
+T-2006,Webhooks,signature,2026-07-03T10:00:00Z,2026-07-03T10:48:00Z,3,yes
+T-2007,Checkout,appearance,2026-07-04T14:00:00Z,2026-07-04T14:20:00Z,4,no
+T-2008,Checkout,appearance,2026-07-04T15:00:00Z,2026-07-04T15:24:00Z,4,no

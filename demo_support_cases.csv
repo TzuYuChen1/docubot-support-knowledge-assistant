@@ -1,0 +1,9 @@
+ticket_id,subject,product,resolution_time,csat,transferred
+T-1001,How can I request a refund?,Payments,35,4,yes
+T-1002,Can I request refund?,Payments,18,5,no
+T-1003,How can I request a refund?,Payments,42,3,yes
+T-1004,Where can I download my invoice?,Payments,12,5,no
+T-1005,Webhook signature verification fails,Webhooks,55,2,yes
+T-1006,Webhook signature verification fails,Webhooks,48,3,yes
+T-1007,How do I change checkout colors?,Checkout,20,4,no
+T-1008,How do I change checkout colors?,Checkout,24,4,no

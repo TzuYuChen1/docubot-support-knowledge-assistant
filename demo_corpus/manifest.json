@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "payments.md",
+    "category": "Payments",
+    "source_url": "https://docs.stripe.com/payments/payment-intents"
+  },
+  {
+    "filename": "checkout.md",
+    "category": "Checkout",
+    "source_url": "https://docs.stripe.com/payments/checkout-sessions"
+  },
+  {
+    "filename": "webhooks.md",
+    "category": "Webhooks",
+    "source_url": "https://docs.stripe.com/webhooks"
+  }
+]
+

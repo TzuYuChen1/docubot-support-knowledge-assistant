@@ -1,0 +1,32 @@
+[
+  {
+    "category": "Payments",
+    "team": "Payments Support",
+    "contact_email": "payments-support@example.com",
+    "message_template": "Please review this Payments question: {question}"
+  },
+  {
+    "category": "Refunds",
+    "team": "Payments Support",
+    "contact_email": "payments-support@example.com",
+    "message_template": "Please review this Refunds question: {question}"
+  },
+  {
+    "category": "Checkout",
+    "team": "Checkout Support",
+    "contact_email": "checkout-support@example.com",
+    "message_template": "Please review this Checkout question: {question}"
+  },
+  {
+    "category": "Webhooks",
+    "team": "Developer Support",
+    "contact_email": "developer-support@example.com",
+    "message_template": "Please review this Webhooks question: {question}"
+  },
+  {
+    "category": "Unknown",
+    "team": "General Support",
+    "contact_email": "general-support@example.com",
+    "message_template": "Please route this documentation question: {question}"
+  }
+]
